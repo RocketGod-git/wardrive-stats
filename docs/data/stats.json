@@ -1,86 +1,90 @@
 {
-  "generatedAt": "2026-12-14T12:11:25Z",
+  "generatedAt": "2026-12-14T12:42:59Z",
   "realtime": {
-    "activeUsers": 85,
+    "activeUsers": 81,
     "events": [
       {
+        "name": "notable_spotted",
+        "count": 544
+      },
+      {
         "name": "screen_view",
-        "count": 799
+        "count": 454
       },
       {
         "name": "tool_opened",
-        "count": 484
+        "count": 353
       },
       {
         "name": "user_engagement",
-        "count": 232
-      },
-      {
-        "name": "notable_spotted",
-        "count": 145
-      },
-      {
-        "name": "capture",
-        "count": 141
+        "count": 215
       },
       {
         "name": "session_start",
-        "count": 66
+        "count": 55
       },
       {
         "name": "upload",
-        "count": 33
+        "count": 50
+      },
+      {
+        "name": "capture",
+        "count": 42
       },
       {
         "name": "mesh_nodes_heard",
-        "count": 27
-      },
-      {
-        "name": "app_version_active",
-        "count": 18
-      },
-      {
-        "name": "device_used",
-        "count": 18
+        "count": 26
       },
       {
         "name": "mesh_radio_connected",
-        "count": 17
+        "count": 26
+      },
+      {
+        "name": "device_used",
+        "count": 25
+      },
+      {
+        "name": "app_version_active",
+        "count": 12
       },
       {
         "name": "first_open",
-        "count": 13
+        "count": 8
       },
       {
-        "name": "chat_opened",
+        "name": "sdr_connected",
         "count": 8
       },
       {
         "name": "app_remove",
-        "count": 7
+        "count": 6
       },
       {
-        "name": "notif_toggle",
-        "count": 7
-      },
-      {
-        "name": "app_update",
-        "count": 4
+        "name": "chat_opened",
+        "count": 5
       },
       {
         "name": "theme_set",
-        "count": 3
+        "count": 5
+      },
+      {
+        "name": "export",
+        "count": 2
+      },
+      {
+        "name": "notable_aircraft",
+        "count": 2
       },
       {
         "name": "app_clear_data",
         "count": 1
       },
       {
-        "name": "chat_sent",
+        "name": "app_update",
         "count": 1
       },
       {
-        "name": "chat_stats_view",
+        "name": "cluster_linked",
         "count": 1
       }
     ],
@@ -88,66 +92,56 @@
       {
         "country": "United States",
         "code": "US",
-        "users": 22
+        "users": 30
       },
       {
         "country": "India",
         "code": "IN",
-        "users": 21
+        "users": 16
       },
       {
         "country": "Pakistan",
         "code": "PK",
-        "users": 9
-      },
-      {
-        "country": "United Kingdom",
-        "code": "GB",
-        "users": 5
-      },
-      {
-        "country": "Australia",
-        "code": "AU",
-        "users": 4
+        "users": 6
       },
       {
         "country": "Bangladesh",
         "code": "BD",
-        "users": 3
+        "users": 5
       },
       {
-        "country": "Belgium",
-        "code": "BE",
-        "users": 2
+        "country": "Canada",
+        "code": "CA",
+        "users": 5
       },
       {
-        "country": "Germany",
-        "code": "DE",
-        "users": 2
+        "country": "United Kingdom",
+        "code": "GB",
+        "users": 4
       },
       {
         "country": "Poland",
         "code": "PL",
+        "users": 3
+      },
+      {
+        "country": "Netherlands",
+        "code": "NL",
         "users": 2
       },
       {
-        "country": "Afghanistan",
-        "code": "AF",
+        "country": "Australia",
+        "code": "AU",
         "users": 1
       },
       {
-        "country": "Costa Rica",
-        "code": "CR",
+        "country": "China",
+        "code": "CN",
         "users": 1
       },
       {
         "country": "France",
         "code": "FR",
-        "users": 1
-      },
-      {
-        "country": "Greece",
-        "code": "GR",
         "users": 1
       },
       {
@@ -161,18 +155,8 @@
         "users": 1
       },
       {
-        "country": "Italy",
-        "code": "IT",
-        "users": 1
-      },
-      {
-        "country": "Malaysia",
-        "code": "MY",
-        "users": 1
-      },
-      {
-        "country": "Morocco",
-        "code": "MA",
+        "country": "Mexico",
+        "code": "MX",
         "users": 1
       },
       {
@@ -186,39 +170,24 @@
         "users": 1
       },
       {
-        "country": "Puerto Rico",
-        "code": "PR",
+        "country": "Russia",
+        "code": "RU",
         "users": 1
       },
       {
-        "country": "Romania",
-        "code": "RO",
-        "users": 1
-      },
-      {
-        "country": "Sri Lanka",
-        "code": "LK",
-        "users": 1
-      },
-      {
-        "country": "Thailand",
-        "code": "TH",
-        "users": 1
-      },
-      {
-        "country": "Ukraine",
-        "code": "UA",
+        "country": "Sweden",
+        "code": "SE",
         "users": 1
       }
     ],
     "platforms": [
       {
         "platform": "Android",
-        "users": 66
+        "users": 68
       },
       {
         "platform": "iOS",
-        "users": 20
+        "users": 11
       }
     ]
   },
@@ -226,67 +195,67 @@
     "1d": {
       "label": "24 hours",
       "totals": {
-        "active": 1453,
-        "events": 80662,
-        "sessions": 3063,
-        "newUsers": 399,
-        "engagementMinutes": 35090,
-        "avgEngagementSec": 1449,
+        "active": 1474,
+        "events": 82088,
+        "sessions": 3117,
+        "newUsers": 414,
+        "engagementMinutes": 36061,
+        "avgEngagementSec": 1468,
         "eventsPerSession": 26.3,
         "engagementRate": 76
       },
       "newReturning": {
-        "new": 603,
-        "returning": 1140
+        "new": 620,
+        "returning": 1150
       },
       "events": [
         {
           "name": "screen_view",
-          "count": 27265
+          "count": 27841
         },
         {
           "name": "tool_opened",
-          "count": 15447
+          "count": 15717
         },
         {
           "name": "notable_spotted",
-          "count": 11909
+          "count": 12077
         },
         {
           "name": "user_engagement",
-          "count": 9868
+          "count": 10065
         },
         {
           "name": "upload",
-          "count": 3195
+          "count": 3223
         },
         {
           "name": "session_start",
-          "count": 2889
+          "count": 2952
         },
         {
           "name": "capture",
-          "count": 2620
+          "count": 2653
         },
         {
           "name": "mesh_nodes_heard",
-          "count": 1520
+          "count": 1529
         },
         {
           "name": "mesh_radio_connected",
-          "count": 1439
+          "count": 1447
         },
         {
           "name": "device_used",
-          "count": 953
+          "count": 967
         },
         {
           "name": "app_version_active",
-          "count": 637
+          "count": 655
         },
         {
           "name": "cluster_linked",
-          "count": 504
+          "count": 515
         },
         {
           "name": "theme_set",
@@ -294,7 +263,7 @@
         },
         {
           "name": "first_open",
-          "count": 399
+          "count": 414
         },
         {
           "name": "notif_toggle",
@@ -302,19 +271,19 @@
         },
         {
           "name": "app_remove",
-          "count": 317
+          "count": 324
         },
         {
           "name": "sdr_connected",
-          "count": 315
+          "count": 320
         },
         {
           "name": "chat_opened",
-          "count": 197
+          "count": 198
         },
         {
           "name": "app_update",
-          "count": 169
+          "count": 172
         },
         {
           "name": "notable_aircraft",
@@ -365,36 +334,36 @@
         {
           "country": "United States",
           "code": "US",
-          "users": 530
+          "users": 535
         },
         {
           "country": "India",
           "code": "IN",
-          "users": 307
+          "users": 309
         },
         {
           "country": "Pakistan",
           "code": "PK",
-          "users": 214
+          "users": 217
         },
         {
           "country": "Bangladesh",
           "code": "BD",
-          "users": 47
-        },
-        {
-          "country": "Canada",
-          "code": "CA",
-          "users": 29
+          "users": 50
         },
         {
           "country": "Germany",
           "code": "DE",
-          "users": 29
+          "users": 31
         },
         {
           "country": "United Kingdom",
           "code": "GB",
+          "users": 31
+        },
+        {
+          "country": "Canada",
+          "code": "CA",
           "users": 29
         },
         {
@@ -405,7 +374,7 @@
         {
           "country": "Nepal",
           "code": "NP",
-          "users": 14
+          "users": 15
         },
         {
           "country": "Netherlands",
@@ -468,6 +437,11 @@
           "users": 7
         },
         {
+          "country": "Afghanistan",
+          "code": "AF",
+          "users": 6
+        },
+        {
           "country": "Malaysia",
           "code": "MY",
           "users": 6
@@ -478,13 +452,13 @@
           "users": 6
         },
         {
-          "country": "Afghanistan",
-          "code": "AF",
+          "country": "Belgium",
+          "code": "BE",
           "users": 5
         },
         {
-          "country": "Belgium",
-          "code": "BE",
+          "country": "New Zealand",
+          "code": "NZ",
           "users": 5
         },
         {
@@ -533,6 +507,11 @@
           "users": 3
         },
         {
+          "country": "Greece",
+          "code": "GR",
+          "users": 3
+        },
+        {
           "country": "Iraq",
           "code": "IQ",
           "users": 3
@@ -548,29 +527,19 @@
           "users": 3
         },
         {
-          "country": "New Zealand",
-          "code": "NZ",
-          "users": 3
-        },
-        {
           "country": "Portugal",
           "code": "PT",
-          "users": 3
-        },
-        {
-          "country": "Puerto Rico",
-          "code": "PR",
           "users": 3
         }
       ],
       "cities": [
         {
           "city": "Not reported",
-          "users": 148
+          "users": 153
         },
         {
           "city": "Lahore",
-          "users": 59
+          "users": 60
         },
         {
           "city": "Karachi",
@@ -590,7 +559,7 @@
         },
         {
           "city": "Lucknow",
-          "users": 23
+          "users": 24
         },
         {
           "city": "Delhi",
@@ -600,25 +569,25 @@
       "platforms": [
         {
           "platform": "Android",
-          "users": 1250,
-          "newUsers": 358
+          "users": 1268,
+          "newUsers": 371
         },
         {
           "platform": "iOS",
-          "users": 203,
-          "newUsers": 41
+          "users": 206,
+          "newUsers": 43
         }
       ],
       "versions": [
         {
           "platform": "Android",
           "version": "3.1.388",
-          "users": 1209
+          "users": 1227
         },
         {
           "platform": "iOS",
           "version": "2.47",
-          "users": 132
+          "users": 135
         },
         {
           "platform": "iOS",
@@ -719,12 +688,12 @@
         },
         {
           "platform": "iOS",
-          "model": "iPhone15,4",
-          "users": 12
+          "model": "iPhone18,1",
+          "users": 13
         },
         {
           "platform": "iOS",
-          "model": "iPhone18,1",
+          "model": "iPhone15,4",
           "users": 12
         },
         {
@@ -739,13 +708,13 @@
         },
         {
           "platform": "Android",
-          "model": "Galaxy S22 Ultra",
+          "model": "Galaxy A15 5G",
           "users": 10
         },
         {
           "platform": "Android",
-          "model": "Pixel 10 Pro",
-          "users": 8
+          "model": "Galaxy S22 Ultra",
+          "users": 10
         },
         {
           "platform": "iOS",
@@ -757,17 +726,17 @@
         {
           "platform": "Android",
           "os": "Android 17",
-          "users": 364
+          "users": 368
         },
         {
           "platform": "Android",
           "os": "Android 16",
-          "users": 319
+          "users": 321
         },
         {
           "platform": "Android",
           "os": "Android 15",
-          "users": 142
+          "users": 145
         },
         {
           "platform": "iOS",
@@ -777,17 +746,17 @@
         {
           "platform": "Android",
           "os": "Android 13",
-          "users": 119
+          "users": 123
         },
         {
           "platform": "Android",
           "os": "Android 14",
-          "users": 92
+          "users": 93
         },
         {
           "platform": "Android",
           "os": "Android 12",
-          "users": 86
+          "users": 89
         },
         {
           "platform": "iOS",
@@ -818,11 +787,11 @@
       "languages": [
         {
           "language": "English",
-          "users": 1288
+          "users": 1308
         },
         {
           "language": "German",
-          "users": 26
+          "users": 27
         },
         {
           "language": "Spanish",
@@ -852,19 +821,19 @@
       "hours": [
         {
           "h": 0,
-          "users": 211
+          "users": 215
         },
         {
           "h": 1,
-          "users": 187
+          "users": 190
         },
         {
           "h": 2,
-          "users": 150
+          "users": 186
         },
         {
           "h": 3,
-          "users": 130
+          "users": 150
         },
         {
           "h": 4,
@@ -896,7 +865,7 @@
         },
         {
           "h": 11,
-          "users": 208
+          "users": 209
         },
         {
           "h": 12,
@@ -932,11 +901,11 @@
         },
         {
           "h": 20,
-          "users": 159
+          "users": 160
         },
         {
           "h": 21,
-          "users": 116
+          "users": 117
         },
         {
           "h": 22,
@@ -944,13 +913,13 @@
         },
         {
           "h": 23,
-          "users": 114
+          "users": 116
         }
       ],
       "weekdays": [
         {
           "d": "Mon",
-          "users": 188
+          "users": 234
         },
         {
           "d": "Tue",
@@ -982,8 +951,8 @@
         "since": "2026-12-13",
         "rangeStart": "2026-12-13",
         "counts": {
-          "notable": 11909,
-          "captures": 2620,
+          "notable": 12077,
+          "captures": 2653,
           "cracked": 63,
           "drones": 10,
           "aircraft": 80,
@@ -992,11 +961,11 @@
         "adapters": [
           {
             "name": "phone",
-            "users": 1323
+            "users": 1339
           },
           {
             "name": "MediaTek MT7612U",
-            "users": 67
+            "users": 68
           },
           {
             "name": "Realtek RTL8821AU",
@@ -1012,7 +981,7 @@
           },
           {
             "name": "Ralink RT5370",
-            "users": 4
+            "users": 5
           },
           {
             "name": "MediaTek MT7612U + MediaTek MT7612U",
@@ -1058,19 +1027,19 @@
         "skins": [
           {
             "name": "TEAL",
-            "users": 973
+            "users": 988
           },
           {
             "name": "TPP",
-            "users": 143
+            "users": 145
           },
           {
             "name": "SONAR_BLUE",
-            "users": 91
+            "users": 92
           },
           {
             "name": "WDGWARS",
-            "users": 81
+            "users": 83
           },
           {
             "name": "TOXIC",
@@ -1078,7 +1047,7 @@
           },
           {
             "name": "CRIMSON",
-            "users": 51
+            "users": 52
           },
           {
             "name": "PLASMA",
@@ -1140,15 +1109,15 @@
         "uploadTargets": [
           {
             "name": "none",
-            "users": 1004
+            "users": 1022
           },
           {
             "name": "wigle+wdgw+wardrift",
-            "users": 174
+            "users": 175
           },
           {
             "name": "wigle+wdgw",
-            "users": 127
+            "users": 128
           },
           {
             "name": "wdgw",
@@ -1160,7 +1129,7 @@
           },
           {
             "name": "wdgw+wardrift",
-            "users": 29
+            "users": 30
           },
           {
             "name": "wardrift",
@@ -1174,59 +1143,59 @@
         "notable": [
           {
             "name": "HOMECAM",
-            "count": 3472
+            "count": 3526
           },
           {
             "name": "TRACKER",
-            "count": 2900
+            "count": 2946
           },
           {
             "name": "USERFLAG",
-            "count": 1503
+            "count": 1505
           },
           {
             "name": "BODYCAM",
-            "count": 1175
+            "count": 1182
           },
           {
             "name": "RIG",
-            "count": 476
+            "count": 485
           },
           {
             "name": "FLEET",
-            "count": 468
+            "count": 476
           },
           {
             "name": "CCTV",
-            "count": 397
+            "count": 413
           },
           {
             "name": "MESH",
-            "count": 351
+            "count": 356
           },
           {
             "name": "HEALTH",
-            "count": 259
+            "count": 262
           },
           {
             "name": "GLASSES",
-            "count": 154
+            "count": 157
           },
           {
             "name": "DRONE",
-            "count": 122
+            "count": 128
           },
           {
             "name": "SURVEILLANCE",
-            "count": 98
+            "count": 100
           },
           {
             "name": "FLIPPER",
-            "count": 96
+            "count": 99
           },
           {
             "name": "ADULTTOY",
-            "count": 94
+            "count": 95
           },
           {
             "name": "EMERGENCYVEH",
@@ -1242,18 +1211,18 @@
           },
           {
             "name": "HACKTOOL",
-            "count": 26
+            "count": 28
           },
           {
             "name": "RETAIL",
             "count": 26
           },
           {
-            "name": "POLICE",
-            "count": 22
+            "name": "SPYCAM",
+            "count": 23
           },
           {
-            "name": "SPYCAM",
+            "name": "POLICE",
             "count": 22
           },
           {
@@ -1300,59 +1269,59 @@
         "tools": [
           {
             "name": "Device Locator",
-            "count": 2106
+            "count": 2150
           },
           {
             "name": "Radar",
-            "count": 1825
+            "count": 1867
           },
           {
             "name": "Finds Map",
-            "count": 1469
+            "count": 1500
           },
           {
             "name": "Device",
-            "count": 1361
+            "count": 1396
           },
           {
             "name": "Notable Devices",
-            "count": 1330
+            "count": 1356
           },
           {
             "name": "Channel Analyzer",
-            "count": 1037
+            "count": 1051
           },
           {
             "name": "Spectrum Analyzer",
-            "count": 873
+            "count": 885
           },
           {
             "name": "Security Mix",
-            "count": 837
+            "count": 847
           },
           {
             "name": "Aurora",
-            "count": 779
+            "count": 787
           },
           {
             "name": "Mesh Radio",
-            "count": 746
-          },
-          {
-            "name": "Nodes",
-            "count": 739
+            "count": 755
           },
           {
             "name": "Drone Tracker",
-            "count": 735
+            "count": 747
+          },
+          {
+            "name": "Nodes",
+            "count": 747
           },
           {
             "name": "SDR",
-            "count": 691
+            "count": 702
           },
           {
             "name": "Phone Cluster",
-            "count": 660
+            "count": 668
           },
           {
             "name": "Wardrift",
@@ -1376,42 +1345,42 @@
         "captureKinds": [
           {
             "name": "handshake",
-            "count": 2059
+            "count": 2087
           },
           {
             "name": "pmkid",
-            "count": 561
+            "count": 566
           }
         ],
         "captureNew": [
           {
             "name": "yes",
-            "count": 2506
+            "count": 2536
           },
           {
             "name": "no",
-            "count": 114
+            "count": 117
           }
         ],
         "uploadsBy": [
           {
             "name": "wdgw",
-            "count": 1454
+            "count": 1469
           },
           {
             "name": "wardrift",
-            "count": 880
+            "count": 889
           },
           {
             "name": "wigle",
-            "count": 861
+            "count": 865
           }
         ],
         "devices": [
           {
             "kind": "board",
             "name": "WardriveESP C5",
-            "users": 90
+            "users": 92
           },
           {
             "kind": "mesh",
@@ -1421,7 +1390,7 @@
           {
             "kind": "board",
             "name": "WardriveESP S3",
-            "users": 43
+            "users": 44
           },
           {
             "kind": "mesh",
@@ -1622,7 +1591,7 @@
         "deviceKinds": [
           {
             "name": "board",
-            "users": 129
+            "users": 131
           },
           {
             "name": "mesh",
@@ -1650,7 +1619,7 @@
           }
         ],
         "chat": {
-          "openedUsers": 123,
+          "openedUsers": 124,
           "senders": 9,
           "sent": 15,
           "byKind": [
@@ -1699,11 +1668,11 @@
         "wild": {
           "minCount": 3,
           "toys": {
-            "total": 94,
+            "total": 95,
             "kinds": [
               {
                 "name": "ADULTTOY",
-                "count": 94
+                "count": 95
               }
             ],
             "cities": [
@@ -1756,7 +1725,7 @@
             "brands": [
               {
                 "name": "Lovense",
-                "count": 25
+                "count": 26
               },
               {
                 "name": "Patoo",
@@ -1787,14 +1756,14 @@
                 "count": 2
               }
             ],
-            "users": 53
+            "users": 54
           },
           "police": {
-            "total": 1275,
+            "total": 1282,
             "kinds": [
               {
                 "name": "BODYCAM",
-                "count": 1175
+                "count": 1182
               },
               {
                 "name": "EMERGENCYVEH",
@@ -1842,14 +1811,14 @@
                 "count": 46
               },
               {
-                "name": "Phoenix",
+                "name": "Philadelphia",
                 "cc": "US",
                 "count": 45
               },
               {
-                "name": "Philadelphia",
+                "name": "Phoenix",
                 "cc": "US",
-                "count": 43
+                "count": 45
               },
               {
                 "name": "New York",
@@ -1860,7 +1829,7 @@
             "brands": [
               {
                 "name": "Axon",
-                "count": 1037
+                "count": 1044
               },
               {
                 "name": "WatchGuard",
@@ -1895,11 +1864,11 @@
             "aircraftCities": []
           },
           "eyes": {
-            "total": 115,
+            "total": 117,
             "kinds": [
               {
                 "name": "SURVEILLANCE",
-                "count": 98
+                "count": 100
               },
               {
                 "name": "TRAFFIC",
@@ -1969,7 +1938,7 @@
             "brands": [
               {
                 "name": "Flock",
-                "count": 98
+                "count": 100
               },
               {
                 "name": "Flock Raven",
@@ -1994,15 +1963,15 @@
             ]
           },
           "hackers": {
-            "total": 122,
+            "total": 127,
             "kinds": [
               {
                 "name": "FLIPPER",
-                "count": 96
+                "count": 99
               },
               {
                 "name": "HACKTOOL",
-                "count": 26
+                "count": 28
               }
             ],
             "cities": [
@@ -2042,6 +2011,11 @@
                 "count": 4
               },
               {
+                "name": "Ashburn",
+                "cc": "US",
+                "count": 3
+              },
+              {
                 "name": "Brisbane",
                 "cc": "AU",
                 "count": 3
@@ -2050,21 +2024,16 @@
                 "name": "Charlotte",
                 "cc": "US",
                 "count": 3
-              },
-              {
-                "name": "Fruitland",
-                "cc": "US",
-                "count": 3
               }
             ],
             "brands": [
               {
                 "name": "Flipper Zero",
-                "count": 96
+                "count": 99
               },
               {
                 "name": "WiFi Pineapple",
-                "count": 22
+                "count": 24
               },
               {
                 "name": "USBKill",
@@ -2083,13 +2052,13 @@
             ]
           },
           "captures": {
-            "total": 2620,
+            "total": 2653,
             "cracked": 63,
             "countries": [
               {
                 "name": "United States",
                 "cc": "US",
-                "count": 2224,
+                "count": 2254,
                 "cracked": 50
               },
               {
@@ -2123,21 +2092,21 @@
                 "cracked": 0
               },
               {
+                "name": "India",
+                "cc": "IN",
+                "count": 11,
+                "cracked": 0
+              },
+              {
                 "name": "Australia",
                 "cc": "AU",
                 "count": 10,
                 "cracked": 0
               },
               {
-                "name": "India",
-                "cc": "IN",
-                "count": 10,
-                "cracked": 0
-              },
-              {
                 "name": "Italy",
                 "cc": "IT",
-                "count": 7,
+                "count": 9,
                 "cracked": 1
               },
               {
@@ -2154,75 +2123,75 @@
     "7d": {
       "label": "7 days",
       "totals": {
-        "active": 9806,
-        "events": 896595,
-        "sessions": 29062,
-        "newUsers": 7849,
-        "engagementMinutes": 350792,
-        "avgEngagementSec": 2146,
-        "eventsPerSession": 30.9,
+        "active": 9817,
+        "events": 898058,
+        "sessions": 29120,
+        "newUsers": 7864,
+        "engagementMinutes": 351765,
+        "avgEngagementSec": 2150,
+        "eventsPerSession": 30.8,
         "engagementRate": 90
       },
       "newReturning": {
-        "new": 8115,
-        "returning": 4848
+        "new": 8127,
+        "returning": 4856
       },
       "events": [
         {
           "name": "screen_view",
-          "count": 331884
+          "count": 332490
         },
         {
           "name": "tool_opened",
-          "count": 200316
+          "count": 200590
         },
         {
           "name": "notable_spotted",
-          "count": 108186
+          "count": 108354
         },
         {
           "name": "user_engagement",
-          "count": 100377
+          "count": 100574
         },
         {
           "name": "session_start",
-          "count": 28808
+          "count": 28873
         },
         {
           "name": "capture",
-          "count": 25695
+          "count": 25728
         },
         {
           "name": "upload",
-          "count": 24532
+          "count": 24560
         },
         {
           "name": "mesh_nodes_heard",
-          "count": 11762
+          "count": 11771
         },
         {
           "name": "mesh_radio_connected",
-          "count": 10994
+          "count": 11002
         },
         {
           "name": "app_version_active",
-          "count": 9116
+          "count": 9134
         },
         {
           "name": "device_used",
-          "count": 8308
+          "count": 8322
         },
         {
           "name": "cluster_linked",
-          "count": 8029
+          "count": 8040
         },
         {
           "name": "first_open",
-          "count": 7849
+          "count": 7864
         },
         {
           "name": "app_remove",
-          "count": 4911
+          "count": 4919
         },
         {
           "name": "theme_set",
@@ -2234,11 +2203,11 @@
         },
         {
           "name": "chat_opened",
-          "count": 2391
+          "count": 2392
         },
         {
           "name": "sdr_connected",
-          "count": 2304
+          "count": 2309
         },
         {
           "name": "notable_aircraft",
@@ -2250,7 +2219,7 @@
         },
         {
           "name": "app_update",
-          "count": 666
+          "count": 669
         },
         {
           "name": "app_clear_data",
@@ -2293,22 +2262,22 @@
         {
           "country": "India",
           "code": "IN",
-          "users": 3813
+          "users": 3815
         },
         {
           "country": "Pakistan",
           "code": "PK",
-          "users": 2478
+          "users": 2481
         },
         {
           "country": "United States",
           "code": "US",
-          "users": 1390
+          "users": 1394
         },
         {
           "country": "Bangladesh",
           "code": "BD",
-          "users": 416
+          "users": 418
         },
         {
           "country": "Saudi Arabia",
@@ -2318,12 +2287,12 @@
         {
           "country": "Germany",
           "code": "DE",
-          "users": 135
+          "users": 136
         },
         {
           "country": "Nepal",
           "code": "NP",
-          "users": 122
+          "users": 123
         },
         {
           "country": "United Arab Emirates",
@@ -2333,7 +2302,7 @@
         {
           "country": "United Kingdom",
           "code": "GB",
-          "users": 103
+          "users": 105
         },
         {
           "country": "Canada",
@@ -2361,14 +2330,14 @@
           "users": 48
         },
         {
-          "country": "Iran",
-          "code": "IR",
+          "country": "Afghanistan",
+          "code": "AF",
           "users": 39
         },
         {
-          "country": "Afghanistan",
-          "code": "AF",
-          "users": 38
+          "country": "Iran",
+          "code": "IR",
+          "users": 39
         },
         {
           "country": "Italy",
@@ -2441,6 +2410,11 @@
           "users": 21
         },
         {
+          "country": "New Zealand",
+          "code": "NZ",
+          "users": 21
+        },
+        {
           "country": "Philippines",
           "code": "PH",
           "users": 21
@@ -2449,11 +2423,6 @@
           "country": "Iraq",
           "code": "IQ",
           "users": 20
-        },
-        {
-          "country": "New Zealand",
-          "code": "NZ",
-          "users": 19
         },
         {
           "country": "South Africa",
@@ -2502,7 +2471,7 @@
         },
         {
           "city": "Lahore",
-          "users": 588
+          "users": 589
         },
         {
           "city": "Islamabad",
@@ -2518,7 +2487,7 @@
         },
         {
           "city": "Lucknow",
-          "users": 261
+          "users": 262
         },
         {
           "city": "Faisalabad",
@@ -2528,20 +2497,20 @@
       "platforms": [
         {
           "platform": "Android",
-          "users": 9129,
-          "newUsers": 7446
+          "users": 9136,
+          "newUsers": 7459
         },
         {
           "platform": "iOS",
-          "users": 702,
-          "newUsers": 403
+          "users": 705,
+          "newUsers": 405
         }
       ],
       "versions": [
         {
           "platform": "Android",
           "version": "3.1.388",
-          "users": 9014
+          "users": 9021
         },
         {
           "platform": "iOS",
@@ -2556,7 +2525,7 @@
         {
           "platform": "iOS",
           "version": "2.47",
-          "users": 137
+          "users": 140
         },
         {
           "platform": "iOS",
@@ -2685,22 +2654,22 @@
         {
           "platform": "Android",
           "os": "Android 16",
-          "users": 2601
+          "users": 2603
         },
         {
           "platform": "Android",
           "os": "Android 17",
-          "users": 1493
+          "users": 1496
         },
         {
           "platform": "Android",
           "os": "Android 15",
-          "users": 1321
+          "users": 1323
         },
         {
           "platform": "Android",
           "os": "Android 13",
-          "users": 1067
+          "users": 1071
         },
         {
           "platform": "Android",
@@ -2710,7 +2679,7 @@
         {
           "platform": "Android",
           "os": "Android 12",
-          "users": 677
+          "users": 679
         },
         {
           "platform": "iOS",
@@ -2746,7 +2715,7 @@
       "languages": [
         {
           "language": "English",
-          "users": 9201
+          "users": 9211
         },
         {
           "language": "Spanish",
@@ -2780,19 +2749,19 @@
       "hours": [
         {
           "h": 0,
-          "users": 1376
+          "users": 1378
         },
         {
           "h": 1,
-          "users": 1349
+          "users": 1351
         },
         {
           "h": 2,
-          "users": 1262
+          "users": 1288
         },
         {
           "h": 3,
-          "users": 1217
+          "users": 1232
         },
         {
           "h": 4,
@@ -2824,7 +2793,7 @@
         },
         {
           "h": 11,
-          "users": 1474
+          "users": 1475
         },
         {
           "h": 12,
@@ -2868,17 +2837,17 @@
         },
         {
           "h": 22,
-          "users": 1038
+          "users": 1039
         },
         {
           "h": 23,
-          "users": 1016
+          "users": 1017
         }
       ],
       "weekdays": [
         {
           "d": "Mon",
-          "users": 5037
+          "users": 5070
         },
         {
           "d": "Tue",
@@ -2898,7 +2867,7 @@
         },
         {
           "d": "Sat",
-          "users": 1509
+          "users": 1510
         },
         {
           "d": "Sun",
@@ -2937,22 +2906,22 @@
         {
           "date": "2026-12-11",
           "activeUsers": 1714,
-          "events": 99651,
+          "events": 99652,
           "notable": 15933,
           "captures": 4420
         },
         {
           "date": "2026-12-12",
-          "activeUsers": 1509,
-          "events": 93168,
+          "activeUsers": 1510,
+          "events": 93204,
           "notable": 15530,
           "captures": 5140
         },
         {
           "date": "2026-12-13",
           "activeUsers": 1376,
-          "events": 75422,
-          "notable": 11484,
+          "events": 75526,
+          "notable": 11494,
           "captures": 2532
         }
       ],
@@ -2960,8 +2929,8 @@
         "since": "2026-12-07",
         "rangeStart": "2026-12-07",
         "counts": {
-          "notable": 108186,
-          "captures": 25695,
+          "notable": 108354,
+          "captures": 25728,
           "cracked": 892,
           "drones": 246,
           "aircraft": 1012,
@@ -2970,7 +2939,7 @@
         "adapters": [
           {
             "name": "phone",
-            "users": 9480
+            "users": 9491
           },
           {
             "name": "MediaTek MT7612U",
@@ -3080,7 +3049,7 @@
         "skins": [
           {
             "name": "TEAL",
-            "users": 8888
+            "users": 8895
           },
           {
             "name": "SONAR_BLUE",
@@ -3088,7 +3057,7 @@
           },
           {
             "name": "TPP",
-            "users": 381
+            "users": 383
           },
           {
             "name": "AMBER",
@@ -3096,7 +3065,7 @@
           },
           {
             "name": "WDGWARS",
-            "users": 314
+            "users": 315
           },
           {
             "name": "TOXIC",
@@ -3158,11 +3127,11 @@
         "uploadTargets": [
           {
             "name": "none",
-            "users": 8964
+            "users": 8973
           },
           {
             "name": "wigle+wdgw+wardrift",
-            "users": 368
+            "users": 369
           },
           {
             "name": "wigle+wdgw",
@@ -3192,55 +3161,55 @@
         "notable": [
           {
             "name": "HOMECAM",
-            "count": 31321
+            "count": 31375
           },
           {
             "name": "TRACKER",
-            "count": 25089
+            "count": 25135
           },
           {
             "name": "BODYCAM",
-            "count": 12986
+            "count": 12993
           },
           {
             "name": "USERFLAG",
-            "count": 11330
+            "count": 11332
           },
           {
             "name": "FLEET",
-            "count": 6338
+            "count": 6346
           },
           {
             "name": "CCTV",
-            "count": 3971
+            "count": 3987
           },
           {
             "name": "RIG",
-            "count": 3656
+            "count": 3665
           },
           {
             "name": "MESH",
-            "count": 2644
+            "count": 2649
           },
           {
             "name": "HEALTH",
-            "count": 2487
+            "count": 2490
           },
           {
             "name": "GLASSES",
-            "count": 1426
+            "count": 1429
           },
           {
             "name": "DRONE",
-            "count": 1168
+            "count": 1174
           },
           {
             "name": "SURVEILLANCE",
-            "count": 980
+            "count": 982
           },
           {
             "name": "ADULTTOY",
-            "count": 833
+            "count": 834
           },
           {
             "name": "EMERGENCYVEH",
@@ -3248,7 +3217,7 @@
           },
           {
             "name": "FLIPPER",
-            "count": 756
+            "count": 759
           },
           {
             "name": "ACTIONCAM",
@@ -3264,11 +3233,11 @@
           },
           {
             "name": "SPYCAM",
-            "count": 246
+            "count": 247
           },
           {
             "name": "HACKTOOL",
-            "count": 243
+            "count": 245
           },
           {
             "name": "RETAIL",
@@ -3342,59 +3311,59 @@
         "tools": [
           {
             "name": "Device Locator",
-            "count": 27571
+            "count": 27616
           },
           {
             "name": "Radar",
-            "count": 22308
+            "count": 22351
           },
           {
             "name": "Device",
-            "count": 20227
+            "count": 20263
           },
           {
             "name": "Finds Map",
-            "count": 18517
+            "count": 18549
           },
           {
             "name": "Notable Devices",
-            "count": 15590
+            "count": 15616
           },
           {
             "name": "Channel Analyzer",
-            "count": 13862
+            "count": 13876
           },
           {
             "name": "Spectrum Analyzer",
-            "count": 12025
+            "count": 12037
           },
           {
             "name": "Security Mix",
-            "count": 11162
+            "count": 11172
           },
           {
             "name": "Drone Tracker",
-            "count": 10243
+            "count": 10255
           },
           {
             "name": "Aurora",
-            "count": 10176
+            "count": 10184
           },
           {
             "name": "Mesh Radio",
-            "count": 9654
+            "count": 9663
           },
           {
             "name": "Nodes",
-            "count": 9565
+            "count": 9573
           },
           {
             "name": "Phone Cluster",
-            "count": 9204
+            "count": 9212
           },
           {
             "name": "SDR",
-            "count": 8395
+            "count": 8406
           },
           {
             "name": "Wardrift",
@@ -3438,42 +3407,42 @@
         "captureKinds": [
           {
             "name": "handshake",
-            "count": 18777
+            "count": 18805
           },
           {
             "name": "pmkid",
-            "count": 6918
+            "count": 6923
           }
         ],
         "captureNew": [
           {
             "name": "yes",
-            "count": 24282
+            "count": 24312
           },
           {
             "name": "no",
-            "count": 1378
+            "count": 1381
           }
         ],
         "uploadsBy": [
           {
             "name": "wdgw",
-            "count": 10890
+            "count": 10905
           },
           {
             "name": "wardrift",
-            "count": 6934
+            "count": 6943
           },
           {
             "name": "wigle",
-            "count": 6708
+            "count": 6712
           }
         ],
         "devices": [
           {
             "kind": "board",
             "name": "WardriveESP C5",
-            "users": 252
+            "users": 253
           },
           {
             "kind": "mesh",
@@ -3769,7 +3738,7 @@
         "deviceKinds": [
           {
             "name": "board",
-            "users": 345
+            "users": 346
           },
           {
             "name": "biscuit",
@@ -3797,7 +3766,7 @@
           }
         ],
         "chat": {
-          "openedUsers": 1459,
+          "openedUsers": 1460,
           "senders": 27,
           "sent": 142,
           "byKind": [
@@ -3846,11 +3815,11 @@
         "wild": {
           "minCount": 3,
           "toys": {
-            "total": 833,
+            "total": 834,
             "kinds": [
               {
                 "name": "ADULTTOY",
-                "count": 833
+                "count": 834
               }
             ],
             "cities": [
@@ -3912,7 +3881,7 @@
               },
               {
                 "name": "Lovense",
-                "count": 182
+                "count": 183
               },
               {
                 "name": "Magic Motion",
@@ -3939,14 +3908,14 @@
                 "count": 18
               }
             ],
-            "users": 301
+            "users": 302
           },
           "police": {
-            "total": 14206,
+            "total": 14213,
             "kinds": [
               {
                 "name": "BODYCAM",
-                "count": 12986
+                "count": 12993
               },
               {
                 "name": "EMERGENCYVEH",
@@ -4000,7 +3969,7 @@
               {
                 "name": "Philadelphia",
                 "cc": "US",
-                "count": 351
+                "count": 353
               },
               {
                 "name": "Detroit",
@@ -4016,7 +3985,7 @@
             "brands": [
               {
                 "name": "Axon",
-                "count": 11923
+                "count": 11930
               },
               {
                 "name": "Cradlepoint",
@@ -4077,11 +4046,11 @@
             ]
           },
           "eyes": {
-            "total": 1088,
+            "total": 1090,
             "kinds": [
               {
                 "name": "SURVEILLANCE",
-                "count": 980
+                "count": 982
               },
               {
                 "name": "GUNSHOT",
@@ -4151,7 +4120,7 @@
             "brands": [
               {
                 "name": "Flock",
-                "count": 975
+                "count": 977
               },
               {
                 "name": "Flock Raven",
@@ -4184,15 +4153,15 @@
             ]
           },
           "hackers": {
-            "total": 1002,
+            "total": 1007,
             "kinds": [
               {
                 "name": "FLIPPER",
-                "count": 756
+                "count": 759
               },
               {
                 "name": "HACKTOOL",
-                "count": 243
+                "count": 245
               },
               {
                 "name": "RFTOOL",
@@ -4203,7 +4172,7 @@
               {
                 "name": "Chicago",
                 "cc": "US",
-                "count": 46
+                "count": 47
               },
               {
                 "name": "Los Angeles",
@@ -4254,11 +4223,11 @@
             "brands": [
               {
                 "name": "Flipper Zero",
-                "count": 748
+                "count": 751
               },
               {
                 "name": "WiFi Pineapple",
-                "count": 198
+                "count": 200
               },
               {
                 "name": "USBKill",
@@ -4334,13 +4303,13 @@
             ]
           },
           "captures": {
-            "total": 25695,
+            "total": 25728,
             "cracked": 892,
             "countries": [
               {
                 "name": "United States",
                 "cc": "US",
-                "count": 22748,
+                "count": 22778,
                 "cracked": 621
               },
               {
@@ -4388,7 +4357,7 @@
               {
                 "name": "India",
                 "cc": "IN",
-                "count": 58,
+                "count": 59,
                 "cracked": 0
               },
               {
@@ -4405,71 +4374,71 @@
     "28d": {
       "label": "28 days",
       "totals": {
-        "active": 13468,
-        "events": 2307379,
-        "sessions": 73445,
-        "newUsers": 11156,
-        "engagementMinutes": 1219838,
+        "active": 13480,
+        "events": 2308842,
+        "sessions": 73577,
+        "newUsers": 11171,
+        "engagementMinutes": 1220811,
         "avgEngagementSec": 5434,
         "eventsPerSession": 31.4,
         "engagementRate": 90
       },
       "newReturning": {
-        "new": 11361,
-        "returning": 6650
+        "new": 11369,
+        "returning": 6658
       },
       "events": [
         {
           "name": "screen_view",
-          "count": 709442
+          "count": 710048
         },
         {
           "name": "notable_spotted",
-          "count": 418328
+          "count": 418496
         },
         {
           "name": "tool_opened",
-          "count": 399192
+          "count": 399466
         },
         {
           "name": "user_engagement",
-          "count": 276730
+          "count": 276927
         },
         {
           "name": "upload",
-          "count": 91041
+          "count": 91069
         },
         {
           "name": "capture",
-          "count": 89279
+          "count": 89312
         },
         {
           "name": "session_start",
-          "count": 73490
+          "count": 73555
         },
         {
           "name": "cluster_linked",
-          "count": 56763
+          "count": 56774
         },
         {
           "name": "mesh_nodes_heard",
-          "count": 40449
+          "count": 40458
         },
         {
           "name": "mesh_radio_connected",
-          "count": 40318
+          "count": 40326
         },
         {
           "name": "device_used",
-          "count": 30220
+          "count": 30234
         },
         {
           "name": "app_version_active",
-          "count": 17579
+          "count": 17597
         },
         {
           "name": "first_open",
-          "count": 11156
+          "count": 11171
         },
         {
           "name": "theme_set",
@@ -4477,7 +4446,7 @@
         },
         {
           "name": "sdr_connected",
-          "count": 9200
+          "count": 9205
         },
         {
           "name": "notif_toggle",
@@ -4485,11 +4454,11 @@
         },
         {
           "name": "app_remove",
-          "count": 6074
+          "count": 6082
         },
         {
           "name": "chat_opened",
-          "count": 5232
+          "count": 5233
         },
         {
           "name": "notable_aircraft",
@@ -4501,7 +4470,7 @@
         },
         {
           "name": "app_update",
-          "count": 2502
+          "count": 2505
         },
         {
           "name": "drone_detected",
@@ -4544,22 +4513,22 @@
         {
           "country": "India",
           "code": "IN",
-          "users": 4419
+          "users": 4421
         },
         {
           "country": "United States",
           "code": "US",
-          "users": 2735
+          "users": 2739
         },
         {
           "country": "Pakistan",
           "code": "PK",
-          "users": 2610
+          "users": 2613
         },
         {
           "country": "Bangladesh",
           "code": "BD",
-          "users": 450
+          "users": 452
         },
         {
           "country": "Saudi Arabia",
@@ -4569,12 +4538,12 @@
         {
           "country": "Germany",
           "code": "DE",
-          "users": 246
+          "users": 247
         },
         {
           "country": "United Kingdom",
           "code": "GB",
-          "users": 213
+          "users": 214
         },
         {
           "country": "Canada",
@@ -4594,7 +4563,7 @@
         {
           "country": "Nepal",
           "code": "NP",
-          "users": 132
+          "users": 133
         },
         {
           "country": "T\u00fcrkiye",
@@ -4669,7 +4638,7 @@
         {
           "country": "Afghanistan",
           "code": "AF",
-          "users": 44
+          "users": 45
         },
         {
           "country": "Iraq",
@@ -4714,7 +4683,7 @@
         {
           "country": "New Zealand",
           "code": "NZ",
-          "users": 29
+          "users": 31
         },
         {
           "country": "Japan",
@@ -4753,7 +4722,7 @@
         },
         {
           "city": "Lahore",
-          "users": 628
+          "users": 629
         },
         {
           "city": "Islamabad",
@@ -4769,7 +4738,7 @@
         },
         {
           "city": "Lucknow",
-          "users": 299
+          "users": 300
         },
         {
           "city": "Faisalabad",
@@ -4779,20 +4748,20 @@
       "platforms": [
         {
           "platform": "Android",
-          "users": 12175,
-          "newUsers": 10135
+          "users": 12188,
+          "newUsers": 10148
         },
         {
           "platform": "iOS",
-          "users": 1341,
-          "newUsers": 1021
+          "users": 1343,
+          "newUsers": 1023
         }
       ],
       "versions": [
         {
           "platform": "Android",
           "version": "3.1.388",
-          "users": 11710
+          "users": 11725
         },
         {
           "platform": "iOS",
@@ -4936,22 +4905,22 @@
         {
           "platform": "Android",
           "os": "Android 16",
-          "users": 3529
+          "users": 3531
         },
         {
           "platform": "Android",
           "os": "Android 17",
-          "users": 2228
+          "users": 2231
         },
         {
           "platform": "Android",
           "os": "Android 15",
-          "users": 1657
+          "users": 1659
         },
         {
           "platform": "Android",
           "os": "Android 13",
-          "users": 1327
+          "users": 1331
         },
         {
           "platform": "Android",
@@ -4961,7 +4930,7 @@
         {
           "platform": "Android",
           "os": "Android 12",
-          "users": 817
+          "users": 819
         },
         {
           "platform": "iOS",
@@ -4997,7 +4966,7 @@
       "languages": [
         {
           "language": "English",
-          "users": 11975
+          "users": 11990
         },
         {
           "language": "Spanish",
@@ -5031,19 +5000,19 @@
       "hours": [
         {
           "h": 0,
-          "users": 2054
+          "users": 2056
         },
         {
           "h": 1,
-          "users": 1975
+          "users": 1977
         },
         {
           "h": 2,
-          "users": 1856
+          "users": 1880
         },
         {
           "h": 3,
-          "users": 1834
+          "users": 1847
         },
         {
           "h": 4,
@@ -5119,17 +5088,17 @@
         },
         {
           "h": 22,
-          "users": 1997
+          "users": 1998
         },
         {
           "h": 23,
-          "users": 2018
+          "users": 2019
         }
       ],
       "weekdays": [
         {
           "d": "Mon",
-          "users": 6180
+          "users": 6206
         },
         {
           "d": "Tue",
@@ -5149,7 +5118,7 @@
         },
         {
           "d": "Sat",
-          "users": 2691
+          "users": 2692
         },
         {
           "d": "Sun",
@@ -5335,22 +5304,22 @@
         {
           "date": "2026-12-11",
           "activeUsers": 1714,
-          "events": 99651,
+          "events": 99652,
           "notable": 15933,
           "captures": 4420
         },
         {
           "date": "2026-12-12",
-          "activeUsers": 1509,
-          "events": 93168,
+          "activeUsers": 1510,
+          "events": 93204,
           "notable": 15530,
           "captures": 5140
         },
         {
           "date": "2026-12-13",
           "activeUsers": 1376,
-          "events": 75422,
-          "notable": 11484,
+          "events": 75526,
+          "notable": 11494,
           "captures": 2532
         }
       ],
@@ -5358,8 +5327,8 @@
         "since": "2026-11-16",
         "rangeStart": "2026-11-16",
         "counts": {
-          "notable": 418328,
-          "captures": 89279,
+          "notable": 418508,
+          "captures": 89312,
           "cracked": 3531,
           "drones": 1617,
           "aircraft": 4248,
@@ -5368,7 +5337,7 @@
         "adapters": [
           {
             "name": "phone",
-            "users": 12947
+            "users": 12960
           },
           {
             "name": "MediaTek MT7612U",
@@ -5526,7 +5495,7 @@
         "skins": [
           {
             "name": "TEAL",
-            "users": 12305
+            "users": 12312
           },
           {
             "name": "SONAR_BLUE",
@@ -5538,7 +5507,7 @@
           },
           {
             "name": "TPP",
-            "users": 645
+            "users": 647
           },
           {
             "name": "WDGWARS",
@@ -5604,7 +5573,7 @@
         "uploadTargets": [
           {
             "name": "none",
-            "users": 12429
+            "users": 12446
           },
           {
             "name": "wigle+wdgw+wardrift",
@@ -5638,55 +5607,55 @@
         "notable": [
           {
             "name": "HOMECAM",
-            "count": 122245
+            "count": 122300
           },
           {
             "name": "TRACKER",
-            "count": 97834
+            "count": 97886
           },
           {
             "name": "BODYCAM",
-            "count": 55293
+            "count": 55301
           },
           {
             "name": "USERFLAG",
-            "count": 37345
+            "count": 37347
           },
           {
             "name": "FLEET",
-            "count": 24021
+            "count": 24029
           },
           {
             "name": "RIG",
-            "count": 15427
+            "count": 15438
           },
           {
             "name": "CCTV",
-            "count": 14819
+            "count": 14835
           },
           {
             "name": "MESH",
-            "count": 10278
+            "count": 10283
           },
           {
             "name": "HEALTH",
-            "count": 9495
+            "count": 9499
           },
           {
             "name": "GLASSES",
-            "count": 5319
+            "count": 5322
           },
           {
             "name": "DRONE",
-            "count": 4631
+            "count": 4637
           },
           {
             "name": "FLIPPER",
-            "count": 3388
+            "count": 3391
           },
           {
             "name": "ADULTTOY",
-            "count": 3125
+            "count": 3126
           },
           {
             "name": "EMERGENCYVEH",
@@ -5694,7 +5663,7 @@
           },
           {
             "name": "SURVEILLANCE",
-            "count": 2757
+            "count": 2759
           },
           {
             "name": "ACTIONCAM",
@@ -5710,11 +5679,11 @@
           },
           {
             "name": "SPYCAM",
-            "count": 1071
+            "count": 1072
           },
           {
             "name": "HACKTOOL",
-            "count": 995
+            "count": 997
           },
           {
             "name": "RETAIL",
@@ -5722,7 +5691,7 @@
           },
           {
             "name": "RAIL",
-            "count": 363
+            "count": 364
           },
           {
             "name": "GUNSHOT",
@@ -5824,59 +5793,59 @@
         "tools": [
           {
             "name": "Device Locator",
-            "count": 49728
+            "count": 49773
           },
           {
             "name": "Radar",
-            "count": 44684
+            "count": 44727
           },
           {
             "name": "Device",
-            "count": 40259
+            "count": 40295
           },
           {
             "name": "Finds Map",
-            "count": 38800
+            "count": 38833
           },
           {
             "name": "Notable Devices",
-            "count": 36632
+            "count": 36658
           },
           {
             "name": "Channel Analyzer",
-            "count": 24903
+            "count": 24917
           },
           {
             "name": "Phone Cluster",
-            "count": 24879
+            "count": 24887
           },
           {
             "name": "Spectrum Analyzer",
-            "count": 21453
+            "count": 21465
           },
           {
             "name": "Nodes",
-            "count": 19930
+            "count": 19938
           },
           {
             "name": "Mesh Radio",
-            "count": 19317
+            "count": 19326
           },
           {
             "name": "Security Mix",
-            "count": 19265
+            "count": 19275
           },
           {
             "name": "Drone Tracker",
-            "count": 19206
+            "count": 19218
           },
           {
             "name": "Aurora",
-            "count": 17822
+            "count": 17830
           },
           {
             "name": "SDR",
-            "count": 15029
+            "count": 15040
           },
           {
             "name": "Wardrift",
@@ -5932,35 +5901,35 @@
         "captureKinds": [
           {
             "name": "handshake",
-            "count": 65975
+            "count": 66003
           },
           {
             "name": "pmkid",
-            "count": 23304
+            "count": 23309
           }
         ],
         "captureNew": [
           {
             "name": "yes",
-            "count": 85286
+            "count": 85316
           },
           {
             "name": "no",
-            "count": 3740
+            "count": 3743
           }
         ],
         "uploadsBy": [
           {
             "name": "wdgw",
-            "count": 38713
+            "count": 38729
           },
           {
             "name": "wardrift",
-            "count": 26197
+            "count": 26206
           },
           {
             "name": "wigle",
-            "count": 26131
+            "count": 26135
           }
         ],
         "devices": [
@@ -6296,7 +6265,7 @@
           }
         ],
         "chat": {
-          "openedUsers": 2178,
+          "openedUsers": 2179,
           "senders": 72,
           "sent": 625,
           "byKind": [
@@ -6349,11 +6318,11 @@
         "wild": {
           "minCount": 3,
           "toys": {
-            "total": 3125,
+            "total": 3126,
             "kinds": [
               {
                 "name": "ADULTTOY",
-                "count": 3125
+                "count": 3126
               }
             ],
             "cities": [
@@ -6415,7 +6384,7 @@
               },
               {
                 "name": "Lovense",
-                "count": 672
+                "count": 673
               },
               {
                 "name": "Magic Motion",
@@ -6442,14 +6411,14 @@
                 "count": 76
               }
             ],
-            "users": 643
+            "users": 644
           },
           "police": {
-            "total": 59879,
+            "total": 59887,
             "kinds": [
               {
                 "name": "BODYCAM",
-                "count": 55293
+                "count": 55301
               },
               {
                 "name": "EMERGENCYVEH",
@@ -6493,7 +6462,7 @@
               {
                 "name": "Philadelphia",
                 "cc": "US",
-                "count": 1326
+                "count": 1328
               },
               {
                 "name": "Anchorage",
@@ -6519,7 +6488,7 @@
             "brands": [
               {
                 "name": "Axon",
-                "count": 51268
+                "count": 51276
               },
               {
                 "name": "Cradlepoint",
@@ -6580,11 +6549,11 @@
             ]
           },
           "eyes": {
-            "total": 3170,
+            "total": 3172,
             "kinds": [
               {
                 "name": "SURVEILLANCE",
-                "count": 2757
+                "count": 2759
               },
               {
                 "name": "GUNSHOT",
@@ -6643,7 +6612,7 @@
               {
                 "name": "Chicago",
                 "cc": "US",
-                "count": 55
+                "count": 56
               },
               {
                 "name": "Jeffersonville",
@@ -6654,7 +6623,7 @@
             "brands": [
               {
                 "name": "Flock",
-                "count": 2728
+                "count": 2730
               },
               {
                 "name": "Flock Raven",
@@ -6687,15 +6656,15 @@
             ]
           },
           "hackers": {
-            "total": 4395,
+            "total": 4400,
             "kinds": [
               {
                 "name": "FLIPPER",
-                "count": 3388
+                "count": 3391
               },
               {
                 "name": "HACKTOOL",
-                "count": 995
+                "count": 997
               },
               {
                 "name": "RFTOOL",
@@ -6716,7 +6685,7 @@
               {
                 "name": "Chicago",
                 "cc": "US",
-                "count": 186
+                "count": 187
               },
               {
                 "name": "Kansas City",
@@ -6757,11 +6726,11 @@
             "brands": [
               {
                 "name": "Flipper Zero",
-                "count": 3349
+                "count": 3352
               },
               {
                 "name": "WiFi Pineapple",
-                "count": 766
+                "count": 768
               },
               {
                 "name": "USBKill",
@@ -6841,13 +6810,13 @@
             ]
           },
           "captures": {
-            "total": 89279,
+            "total": 89312,
             "cracked": 3531,
             "countries": [
               {
                 "name": "United States",
                 "cc": "US",
-                "count": 76273,
+                "count": 76303,
                 "cracked": 2758
               },
               {
@@ -6895,7 +6864,7 @@
               {
                 "name": "India",
                 "cc": "IN",
-                "count": 249,
+                "count": 250,
                 "cracked": 0
               },
               {
@@ -6912,71 +6881,71 @@
     "90d": {
       "label": "90 days",
       "totals": {
-        "active": 17961,
-        "events": 4379335,
+        "active": 17976,
+        "events": 4380819,
         "sessions": 165455,
-        "newUsers": 17550,
-        "engagementMinutes": 2772426,
-        "avgEngagementSec": 9261,
+        "newUsers": 17565,
+        "engagementMinutes": 2773399,
+        "avgEngagementSec": 9257,
         "eventsPerSession": 26.5,
         "engagementRate": 91
       },
       "newReturning": {
-        "new": 17717,
-        "returning": 8664
+        "new": 17736,
+        "returning": 8671
       },
       "events": [
         {
           "name": "screen_view",
-          "count": 1250181
+          "count": 1250791
         },
         {
           "name": "notable_spotted",
-          "count": 865114
+          "count": 865294
         },
         {
           "name": "tool_opened",
-          "count": 697297
+          "count": 697572
         },
         {
           "name": "user_engagement",
-          "count": 659994
+          "count": 660191
         },
         {
           "name": "capture",
-          "count": 178730
+          "count": 178763
         },
         {
           "name": "session_start",
-          "count": 166151
+          "count": 166218
         },
         {
           "name": "upload",
-          "count": 135619
+          "count": 135648
         },
         {
           "name": "cluster_linked",
-          "count": 94742
+          "count": 94753
         },
         {
           "name": "mesh_radio_connected",
-          "count": 59880
+          "count": 59888
         },
         {
           "name": "mesh_nodes_heard",
-          "count": 58731
+          "count": 58740
         },
         {
           "name": "device_used",
-          "count": 53392
+          "count": 53407
         },
         {
           "name": "app_version_active",
-          "count": 39051
+          "count": 39069
         },
         {
           "name": "sdr_connected",
-          "count": 20993
+          "count": 20998
         },
         {
           "name": "theme_set",
@@ -6984,7 +6953,7 @@
         },
         {
           "name": "first_open",
-          "count": 17550
+          "count": 17565
         },
         {
           "name": "notif_toggle",
@@ -6996,11 +6965,11 @@
         },
         {
           "name": "chat_opened",
-          "count": 8286
+          "count": 8287
         },
         {
           "name": "app_remove",
-          "count": 7653
+          "count": 7661
         },
         {
           "name": "capture_cracked",
@@ -7008,7 +6977,7 @@
         },
         {
           "name": "app_update",
-          "count": 5199
+          "count": 5202
         },
         {
           "name": "drone_detected",
@@ -7051,32 +7020,32 @@
         {
           "country": "United States",
           "code": "US",
-          "users": 5007
+          "users": 5011
         },
         {
           "country": "India",
           "code": "IN",
-          "users": 4541
+          "users": 4543
         },
         {
           "country": "Pakistan",
           "code": "PK",
-          "users": 2644
+          "users": 2647
         },
         {
           "country": "Bangladesh",
           "code": "BD",
-          "users": 495
+          "users": 497
         },
         {
           "country": "Germany",
           "code": "DE",
-          "users": 410
+          "users": 411
         },
         {
           "country": "United Kingdom",
           "code": "GB",
-          "users": 378
+          "users": 379
         },
         {
           "country": "Canada",
@@ -7126,7 +7095,7 @@
         {
           "country": "Nepal",
           "code": "NP",
-          "users": 136
+          "users": 137
         },
         {
           "country": "Iran",
@@ -7219,13 +7188,18 @@
           "users": 54
         },
         {
+          "country": "Afghanistan",
+          "code": "AF",
+          "users": 47
+        },
+        {
           "country": "Belgium",
           "code": "BE",
           "users": 47
         },
         {
-          "country": "Afghanistan",
-          "code": "AF",
+          "country": "New Zealand",
+          "code": "NZ",
           "users": 46
         },
         {
@@ -7237,11 +7211,6 @@
           "country": "Ukraine",
           "code": "UA",
           "users": 45
-        },
-        {
-          "country": "New Zealand",
-          "code": "NZ",
-          "users": 44
         },
         {
           "country": "China",
@@ -7260,7 +7229,7 @@
         },
         {
           "city": "Lahore",
-          "users": 638
+          "users": 639
         },
         {
           "city": "Islamabad",
@@ -7276,7 +7245,7 @@
         },
         {
           "city": "Atlanta",
-          "users": 350
+          "users": 351
         },
         {
           "city": "Delhi",
@@ -7286,20 +7255,20 @@
       "platforms": [
         {
           "platform": "Android",
-          "users": 16125,
-          "newUsers": 15636
+          "users": 16141,
+          "newUsers": 15649
         },
         {
           "platform": "iOS",
-          "users": 1872,
-          "newUsers": 1914
+          "users": 1874,
+          "newUsers": 1916
         }
       ],
       "versions": [
         {
           "platform": "Android",
           "version": "3.1.388",
-          "users": 11757
+          "users": 11770
         },
         {
           "platform": "Android",
@@ -7443,22 +7412,22 @@
         {
           "platform": "Android",
           "os": "Android 16",
-          "users": 5283
+          "users": 5285
         },
         {
           "platform": "Android",
           "os": "Android 17",
-          "users": 3136
+          "users": 3139
         },
         {
           "platform": "Android",
           "os": "Android 15",
-          "users": 2177
+          "users": 2179
         },
         {
           "platform": "Android",
           "os": "Android 13",
-          "users": 1638
+          "users": 1642
         },
         {
           "platform": "Android",
@@ -7468,7 +7437,7 @@
         {
           "platform": "Android",
           "os": "Android 12",
-          "users": 1056
+          "users": 1058
         },
         {
           "platform": "iOS",
@@ -7504,7 +7473,7 @@
       "languages": [
         {
           "language": "English",
-          "users": 15255
+          "users": 15273
         },
         {
           "language": "Spanish",
@@ -7538,19 +7507,19 @@
       "hours": [
         {
           "h": 0,
-          "users": 2947
+          "users": 2949
         },
         {
           "h": 1,
-          "users": 2839
+          "users": 2841
         },
         {
           "h": 2,
-          "users": 2732
+          "users": 2755
         },
         {
           "h": 3,
-          "users": 2720
+          "users": 2733
         },
         {
           "h": 4,
@@ -7626,17 +7595,17 @@
         },
         {
           "h": 22,
-          "users": 2969
+          "users": 2970
         },
         {
           "h": 23,
-          "users": 2938
+          "users": 2939
         }
       ],
       "weekdays": [
         {
           "d": "Mon",
-          "users": 7626
+          "users": 7646
         },
         {
           "d": "Tue",
@@ -7656,7 +7625,7 @@
         },
         {
           "d": "Sat",
-          "users": 4508
+          "users": 4509
         },
         {
           "d": "Sun",
@@ -8276,22 +8245,22 @@
         {
           "date": "2026-12-11",
           "activeUsers": 1714,
-          "events": 99651,
+          "events": 99652,
           "notable": 15933,
           "captures": 4420
         },
         {
           "date": "2026-12-12",
-          "activeUsers": 1509,
-          "events": 93168,
+          "activeUsers": 1510,
+          "events": 93204,
           "notable": 15530,
           "captures": 5140
         },
         {
           "date": "2026-12-13",
           "activeUsers": 1376,
-          "events": 75422,
-          "notable": 11484,
+          "events": 75526,
+          "notable": 11494,
           "captures": 2532
         }
       ],
@@ -8299,8 +8268,8 @@
         "since": "2026-10-18",
         "rangeStart": "2026-09-15",
         "counts": {
-          "notable": 865114,
-          "captures": 178730,
+          "notable": 865294,
+          "captures": 178763,
           "cracked": 5649,
           "drones": 4107,
           "aircraft": 8907,
@@ -8309,7 +8278,7 @@
         "adapters": [
           {
             "name": "phone",
-            "users": 15522
+            "users": 15532
           },
           {
             "name": "adapter: none",
@@ -8467,7 +8436,7 @@
         "skins": [
           {
             "name": "TEAL",
-            "users": 15064
+            "users": 15075
           },
           {
             "name": "SONAR_BLUE",
@@ -8479,7 +8448,7 @@
           },
           {
             "name": "TPP",
-            "users": 967
+            "users": 969
           },
           {
             "name": "TOXIC",
@@ -8545,7 +8514,7 @@
         "uploadTargets": [
           {
             "name": "none",
-            "users": 15161
+            "users": 15171
           },
           {
             "name": "wigle+wdgw",
@@ -8579,59 +8548,59 @@
         "notable": [
           {
             "name": "HOMECAM",
-            "count": 225497
+            "count": 225552
           },
           {
             "name": "TRACKER",
-            "count": 185988
+            "count": 186040
           },
           {
             "name": "BODYCAM",
-            "count": 109785
+            "count": 109793
           },
           {
             "name": "USERFLAG",
-            "count": 46912
+            "count": 46914
           },
           {
             "name": "FLEET",
-            "count": 46824
+            "count": 46832
           },
           {
             "name": "CCTV",
-            "count": 26422
+            "count": 26438
           },
           {
             "name": "MESH",
-            "count": 21828
+            "count": 21833
           },
           {
             "name": "HEALTH",
-            "count": 18358
+            "count": 18362
           },
           {
             "name": "RIG",
-            "count": 16831
+            "count": 16842
           },
           {
             "name": "GLASSES",
-            "count": 10147
+            "count": 10150
           },
           {
             "name": "DRONE",
-            "count": 9019
+            "count": 9025
           },
           {
             "name": "FLIPPER",
-            "count": 7052
+            "count": 7055
           },
           {
             "name": "ADULTTOY",
-            "count": 5866
+            "count": 5867
           },
           {
             "name": "SURVEILLANCE",
-            "count": 5820
+            "count": 5822
           },
           {
             "name": "EMERGENCYVEH",
@@ -8651,11 +8620,11 @@
           },
           {
             "name": "SPYCAM",
-            "count": 2026
+            "count": 2027
           },
           {
             "name": "HACKTOOL",
-            "count": 2013
+            "count": 2015
           },
           {
             "name": "RETAIL",
@@ -8663,7 +8632,7 @@
           },
           {
             "name": "RAIL",
-            "count": 669
+            "count": 670
           },
           {
             "name": "GUNSHOT",
@@ -8765,59 +8734,59 @@
         "tools": [
           {
             "name": "Device Locator",
-            "count": 74672
+            "count": 74717
           },
           {
             "name": "Radar",
-            "count": 69788
+            "count": 69831
           },
           {
             "name": "Finds Map",
-            "count": 60449
+            "count": 60482
           },
           {
             "name": "Notable Devices",
-            "count": 57312
+            "count": 57338
           },
           {
             "name": "Device",
-            "count": 57134
+            "count": 57170
           },
           {
             "name": "Channel Analyzer",
-            "count": 38567
+            "count": 38581
           },
           {
             "name": "Spectrum Analyzer",
-            "count": 34849
+            "count": 34861
           },
           {
             "name": "Phone Cluster",
-            "count": 32229
+            "count": 32237
           },
           {
             "name": "Security Mix",
-            "count": 31186
+            "count": 31196
           },
           {
             "name": "Mesh Radio",
-            "count": 30802
+            "count": 30811
           },
           {
             "name": "Aurora",
-            "count": 30134
+            "count": 30142
           },
           {
             "name": "Drone Tracker",
-            "count": 27440
+            "count": 27452
           },
           {
             "name": "Nodes",
-            "count": 27288
+            "count": 27296
           },
           {
             "name": "SDR",
-            "count": 22407
+            "count": 22418
           },
           {
             "name": "Wardrift",
@@ -8877,35 +8846,35 @@
         "captureKinds": [
           {
             "name": "handshake",
-            "count": 124000
+            "count": 124028
           },
           {
             "name": "pmkid",
-            "count": 36114
+            "count": 36119
           }
         ],
         "captureNew": [
           {
             "name": "yes",
-            "count": 146257
+            "count": 146287
           },
           {
             "name": "no",
-            "count": 5369
+            "count": 5372
           }
         ],
         "uploadsBy": [
           {
             "name": "wdgw",
-            "count": 59389
+            "count": 59405
           },
           {
             "name": "wigle",
-            "count": 38719
+            "count": 38723
           },
           {
             "name": "wardrift",
-            "count": 37511
+            "count": 37520
           }
         ],
         "devices": [
@@ -9241,7 +9210,7 @@
           }
         ],
         "chat": {
-          "openedUsers": 2930,
+          "openedUsers": 2931,
           "senders": 128,
           "sent": 1004,
           "byKind": [
@@ -9294,11 +9263,11 @@
         "wild": {
           "minCount": 3,
           "toys": {
-            "total": 5866,
+            "total": 5867,
             "kinds": [
               {
                 "name": "ADULTTOY",
-                "count": 5866
+                "count": 5867
               }
             ],
             "cities": [
@@ -9360,7 +9329,7 @@
               },
               {
                 "name": "Lovense",
-                "count": 1002
+                "count": 1003
               },
               {
                 "name": "Magic Motion",
@@ -9387,14 +9356,14 @@
                 "count": 105
               }
             ],
-            "users": 936
+            "users": 937
           },
           "police": {
-            "total": 118172,
+            "total": 118180,
             "kinds": [
               {
                 "name": "BODYCAM",
-                "count": 109785
+                "count": 109793
               },
               {
                 "name": "EMERGENCYVEH",
@@ -9438,7 +9407,7 @@
               {
                 "name": "Philadelphia",
                 "cc": "US",
-                "count": 2587
+                "count": 2589
               },
               {
                 "name": "Mount Vernon",
@@ -9464,7 +9433,7 @@
             "brands": [
               {
                 "name": "Axon",
-                "count": 72615
+                "count": 72623
               },
               {
                 "name": "Cradlepoint",
@@ -9525,11 +9494,11 @@
             ]
           },
           "eyes": {
-            "total": 6582,
+            "total": 6584,
             "kinds": [
               {
                 "name": "SURVEILLANCE",
-                "count": 5820
+                "count": 5822
               },
               {
                 "name": "GUNSHOT",
@@ -9593,13 +9562,13 @@
               {
                 "name": "Chicago",
                 "cc": "US",
-                "count": 113
+                "count": 114
               }
             ],
             "brands": [
               {
                 "name": "Flock",
-                "count": 3946
+                "count": 3948
               },
               {
                 "name": "Flock Raven",
@@ -9632,15 +9601,15 @@
             ]
           },
           "hackers": {
-            "total": 9091,
+            "total": 9096,
             "kinds": [
               {
                 "name": "FLIPPER",
-                "count": 7052
+                "count": 7055
               },
               {
                 "name": "HACKTOOL",
-                "count": 2013
+                "count": 2015
               },
               {
                 "name": "RFTOOL",
@@ -9661,7 +9630,7 @@
               {
                 "name": "Chicago",
                 "cc": "US",
-                "count": 315
+                "count": 316
               },
               {
                 "name": "Kansas City",
@@ -9702,11 +9671,11 @@
             "brands": [
               {
                 "name": "Flipper Zero",
-                "count": 5341
+                "count": 5344
               },
               {
                 "name": "WiFi Pineapple",
-                "count": 1178
+                "count": 1180
               },
               {
                 "name": "USBKill",
@@ -9790,13 +9759,13 @@
             ]
           },
           "captures": {
-            "total": 178730,
+            "total": 178763,
             "cracked": 5649,
             "countries": [
               {
                 "name": "United States",
                 "cc": "US",
-                "count": 158132,
+                "count": 158162,
                 "cracked": 4648
               },
               {
